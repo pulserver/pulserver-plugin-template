@@ -1,7 +1,5 @@
 name: Plugin CI
 on:
-  push:
-    branches: [main]
   pull_request:
     paths:
       - ".github/**"
@@ -10,6 +8,7 @@ on:
       - "sequences/**"
       - "recon/**"
       - "tests/**"
+      - "examples/**"
       - "docs/manual.md"
       - "pyproject.toml"
       - "plugin-release.json"

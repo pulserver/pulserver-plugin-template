@@ -30,6 +30,30 @@ its sequence/reconstruction pairing. For a sequence-only entry, replacement also
 removes the old reconstruction link: configure the required reconstruction before
 using that slot.
 
+## Example protocols
+
+The bundle includes small-matrix starting prescriptions for each sequence.
+Their source is in `examples/protocols/`; the build resolves the complete
+parameter listing and records its units. The installed copy is
+`BASE/plugins/{{package}}/{{version}}/example-protocols.json`.
+
+With an interpreter that includes `install_plugin_protocols.py`, installation
+adds the selected sequence's examples to the scanner protocol library at the
+chosen index and runs the protocol-registration command. The examples appear
+in the same category as the interpreter's Pulserver-Example protocol, with
+their acquisition name and index in the title. Open the example, select the
+site's coil and prescribe its position and coverage before Save Rx and prescan.
+
+An older interpreter still receives the portable prescriptions; update its
+protocol-import helper to add them to the native library. `--protocol-template`
+selects another compatible site-exported template. Site protocols without the
+installer's ownership marker are preserved. Replacing a slot retires its old
+managed examples, keeping a recoverable backup.
+
+These are starting prescriptions for functional checks, not clinical protocols.
+The scanner evaluates the timing and hardware limits when the series is opened
+and when Save Rx prepares the acquisition.
+
 ## Use on the scanner
 
 Select PSD `pulserver50` for the example installation above. The same index has
@@ -93,4 +117,3 @@ Software tests check packaging and plugin behaviour. Validate timing, scanner
 playback and reconstruction for the prescribed protocol at the site; a successful
 installation is not a scanner acceptance test.
 
-MIT licence. Third-party software and datasets retain their own terms.
