@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pulserver-example"
+version = "0.0.1"
+description = "Minimal Pulserver sequence and reconstruction plugin example"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["pulserver>=0.4.82", "pypulseqpp>=0.0.111", "bartorch>=0.0.63"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "build", "reportlab>=4,<5", "tomli; python_version < '3.11'"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
