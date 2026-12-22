@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "name": "example-gre",
+  "plugin": "example_gre",
+  "title": "example_gre",
+  "description": "Single-slice fully sampled spoiled GRE with the example PICS reconstruction.",
+  "sequence_type": "gradient_echo",
+  "options": {},
+  "parameters": {
+    "nx": 64,
+    "ny": 32
+  }
+}
