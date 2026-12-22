@@ -13,7 +13,7 @@ license-files = ["LICENSE"]
 dependencies = ["pulserver>=0.4.82", "pypulseqpp>=0.0.111", "bartorch>=0.0.63"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "build", "reportlab>=4,<5", "tomli; python_version < '3.11'"]
+dev = ["pytest>=8", "build", "reportlab>=4,<5", "pypdf>=5,<7", "tomli; python_version < '3.11'"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
